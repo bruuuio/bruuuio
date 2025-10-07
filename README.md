@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm bruuuio 👋
 
-<!--
-**bruuuio/bruuuio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate developer who loves building things with **JavaScript**, **Python**, and **React**! Whether it's crafting dynamic web apps, experimenting with new frameworks, or solving interesting problems, I enjoy bringing ideas to life with code.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
+- **Languages:** JavaScript, Python
+- **Frameworks/Libraries:** React
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 What I’m Working On
+- Exploring new JavaScript tools and libraries
+- Building interactive web applications with React
+- Leveling up my Python skills
+
+## 🌱 Currently Learning
+- Advanced React patterns
+- Modern Python development
+
+## 💡 Fun Fact
+I’m always eager to collaborate, learn new technologies, and contribute to open source!
+
+---
+
+Feel free to connect or check out my projects!
